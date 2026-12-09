@@ -1,51 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Peace Uduak | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Peace Uduak | Portfolio</title>
+ <link rel="stylesheet" href="style.css">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+ <link
+  href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Montserrat:wght@400;600&display=swap"
+  rel="stylesheet">
+
 
 </head>
+
 <body>
 
-    <header>
-        <div class="header-inner">
-            <!-- Fixed Hamburger Button -->
-            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
+ <header>
+  <div class="header-inner">
+   <a href="#home" class="logo">Peace Uduak</a>
 
-            <nav id="primary-navigation" aria-label="Main Navigation">
-                <ul>
-                    <li class="active">
-                        <a href="#" aria-current="page">HOME</a>
-                        <!-- Custom SVG Cursor -->
-                        <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                            <path d="M5.5 3.5L18.5 14.5H12.5L9.5 20.5L5.5 3.5Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round"/>
-                        </svg>
-                    </li>
-                    <li><a href="#">ABOUT ME</a></li>
-                    <li><a href="#">WHY ME</a></li>
-                    <li><a href="#">PROJECTS</a></li>
-                    <li><a href="#">CTA</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+   <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
+    aria-controls="primary-navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+   </button>
 
-    <main>
-        <!-- Empty space representing the dark section in the screenshot -->
-    </main>
+   <nav id="primary-navigation" aria-label="Main Navigation">
+    <ul>
+     <li class="active">
+      <a href="#home" class="nav-link">HOME</a>
+      <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+       <path d="M5.5 3.5L18.5 14.5H12.5L9.5 20.5L5.5 3.5Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.5"
+        stroke-linejoin="round" />
+      </svg>
+     </li>
+     <li>
+      <a href="#about" class="nav-link">ABOUT ME</a>
+     </li>
+     <li>
+      <a href="#why-me" class="nav-link">WHY ME</a>
+     </li>
+     <li>
+      <a href="#projects" class="nav-link">PROJECTS</a>
+     </li>
+     <li>
+      <a href="#cta" class="nav-link">CTA</a>
+     </li>
+    </ul>
+   </nav>
+  </div>
+ </header>
 
-    <script>
+ <main>
+  <section id="home">
+   <div class="section-content">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hi, I'm Peace Uduak. I am a passionate developer focused on creating impactful digital experiences.</p>
+   </div>
+  </section>
 
-    </script>
+  <section id="about">
+   <div class="section-content">
+    <h2>About Me</h2>
+    <p>I specialize in front-end development, UI/UX design, and creating responsive web applications. I love turning
+     complex problems into simple, beautiful, and intuitive designs.</p>
+   </div>
+  </section>
+
+  <section id="why-me">
+   <div class="section-content">
+    <h2>Why Choose Me?</h2>
+    <p>I combine technical expertise with a strong eye for design. I don't just write code; I build experiences that
+     engage users and drive results.</p>
+   </div>
+  </section>
+
+  <section id="projects">
+   <div class="section-content">
+    <h2>My Projects</h2>
+    <p>Here are some of the projects I've worked on recently. From e-commerce platforms to interactive web applications,
+     I have a diverse portfolio.</p>
+   </div>
+  </section>
+
+  <section id="cta">
+   <div class="section-content">
+    <h2>Let's Work Together</h2>
+    <p>Ready to bring your ideas to life? Get in touch with me today and let's discuss how I can help you achieve your
+     goals.</p>
+   </div>
+  </section>
+ </main>
+
+
+ <script src="script.js"></script>
 </body>
+
 </html>
