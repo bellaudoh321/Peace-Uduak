@@ -51,13 +51,20 @@ header {
 }
 
 .logo {
- font-family: var(--font-heading);
- font-size: 1.5rem;
- color: var(--color-text-main);
- text-transform: uppercase;
- letter-spacing: 1px;
  text-decoration: none;
  z-index: 101;
+ display: flex;
+ align-items: center;
+}
+
+.logo img {
+ height: 60px;
+ width: auto;
+ display: block;
+ border-radius: 50%;
+ aspect-ratio: 1 / 1;
+ object-fit: cover;
+ border: 2px solid #5A0635;
 }
 
 .hamburger {
@@ -229,9 +236,9 @@ section:nth-child(even) {
   padding: 0 3rem;
  }
 
- .logo {
-  font-size: 2rem;
- }
+.logo img {
+ height: 80px;
+}
 
  .hamburger {
   display: none;
@@ -268,6 +275,10 @@ section:nth-child(even) {
  :root {
   --header-height: 120px;
  }
+ 
+ .logo img {
+ height: 95px;
+}
 
  ul {
   gap: 2rem;
