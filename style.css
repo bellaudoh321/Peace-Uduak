@@ -1,6 +1,6 @@
 :root {
  --color-bg-header: #B1DB0F;
- --color-bg-body: #000000;
+ --color-bg-body: #5A0635;
  --color-text-main: #5A0635;
  --color-pill-bg: #D75FA2;
  --color-text-light: #ffffff;
@@ -194,6 +194,11 @@ section {
 
 .section-content {
  max-width: 800px;
+}
+
+#about,
+#projects{
+ background-color:#5A0635;
 }
 
 section h2 {
