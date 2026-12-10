@@ -211,6 +211,8 @@ li.active .cursor-icon {
   object-fit: contain;
   display: block;
   transform: translateX(-7%);
+    -webkit-mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
 }
 
 /* 2. The PORTFOLIO Text */
