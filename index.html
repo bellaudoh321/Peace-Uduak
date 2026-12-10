@@ -1,129 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Peace Uduak | Portfolio</title>
- <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100009">
+  <meta name="description" content="Graphic design portfolio of Peace Uduak Godwin.">
+  <title>Peace Uduak Godwin | Graphic Design Portfolio</title>
 
- <link rel="preconnect" href="https://fonts.googleapis.com">
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
- <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
- <link
-  href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Montserrat:wght@400;600&display=swap"
-  rel="stylesheet">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
- <header>
-  <div class="header-inner">
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Peace Uduak - Peastar Graphix">
+        <img src="logo.jpg" alt="Peastar Graphix Logo">
+      </a>
 
-   <a href="index.html" class="logo" aria-label="Peace Uduak - Peastar Graphix">
-    <img src="logo.jpg" alt="Peastar Graphix Logo">
-   </a>
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-   <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false"
-    aria-controls="primary-navigation">
-    <span></span>
-    <span></span>
-    <span></span>
-   </button>
+      <nav id="primary-navigation" aria-label="Main Navigation">
+        <ul>
+          <li class="active">
+            <a href="index.html" class="nav-link">HOME</a>
+            <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M5.5 3.5L18.5 14.5H12.5L9.5 20.5L5.5 3.5Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" />
+            </svg>
+          </li>
+          <li><a href="about.html" class="nav-link">ABOUT ME</a></li>
+          <li><a href="why-me.html" class="nav-link">WHY ME</a></li>
+          <li><a href="projects.html" class="nav-link">PROJECTS</a></li>
+          <li><a href="cta.html" class="nav-link">CTA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-   <nav id="primary-navigation" aria-label="Main Navigation">
-    <ul>
+  <!-- HERO SECTION -->
+  <main class="portfolio-cover">
+    
+    <!-- THE TRANSPARENT PNG IMAGE -->
+    <img class="portrait" src="peace-portrait.png" alt="Peace Uduak Godwin smiling with her arms crossed" fetchpriority="high">
 
-     <li class="active">
-      <a href="index.html" class="nav-link">HOME</a>
-      <svg class="cursor-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-       <path d="M5.5 3.5L18.5 14.5H12.5L9.5 20.5L5.5 3.5Z" fill="#1A1A1A" stroke="#1A1A1A" stroke-width="1.5"
-        stroke-linejoin="round" />
-      </svg>
-     </li>
+    <!-- THE PORTFOLIO TEXT -->
+    <h1 class="portfolio-title">
+      PO<span class="outlined" aria-hidden="true">RTF</span>OLIO
+    </h1>
 
-     <li>
-      <a href="about.html" class="nav-link">ABOUT ME</a>
-     </li>
+    <!-- BADGE -->
+    <div class="design-badge">My Graphic<br>Design</div>
 
-     <li>
-      <a href="why-me.html" class="nav-link">WHY ME</a>
-     </li>
+    <!-- NAME & ARROW -->
+    <div class="designer-name">
+<!--       <svg class="name-arrow" viewBox="0 0 100 100" role="img" aria-label="Arrow pointing to the designer">
+  <path d="M 100 45 L 35 45 L 35 15 L 0 50 L 35 85 L 35 55 L 100 55 Z" fill="#D75FA2"></path>
+</svg> -->
+      <span>PEACE UDUAK<br>GODWIN</span>
+    </div>
 
-     <li>
-      <a href="projects.html" class="nav-link">PROJECTS</a>
-     </li>
+  </main>
 
-     <li>
-      <a href="cta.html" class="nav-link">CTA</a>
-     </li>
-    </ul>
-   </nav>
-  </div>
- </header>
-
- 
-<!--   <section>
- <div class="section-content">
-  <h2>Welcome to My Portfolio</h2>
-  <p>Hi, I'm Peace Uduak. I am a passionate graphic designer focused on creating beautiful designs.</p>
- </div>
-</section> -->
-  
-  
-<!--   <main class="home-main">
- <div class="hero-container">
-
-<img src="/peace-portait.jpg" alt="Peace Uduak Godwin" class="hero-image">
-
-<div class="badge-graphic-design">
- My Graphic<br>Design
-</div>
-
-<h1 class="portfolio-title">PORTFOLIO</h1>
-
-<div class="name-container">
-
- <svg class="arrow-icon" viewBox="0 0 100 50" xmlns="http://www.w3.org/2000/svg">
-  <path d="M100 25 L0 25 M25 5 L0 25 L25 45" fill="none" stroke="#D75FA2" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
- </svg>
- <div class="name-text">PEACE UDUAK<br>GODWIN</div>
-</div>
-
- </div>
-</main> -->
-
-<main class="home-main">
- <div class="hero-container">
-  
-  <!-- The Text (Behind the image) -->
-  <h1 class="portfolio-title">PORTFOLIO</h1>
-  
-  <!-- The Image (Left-aligned, black bg removed via CSS) -->
-  <img src="/peace-portait.jpg" alt="Peace Uduak Godwin" class="hero-image">
-  
-  <!-- The Badge -->
-  <div class="badge-graphic-design">
-   My Graphic<br>Design
-  </div>
-  
-  <!-- The Name & Arrow -->
-  <div class="name-container">
-   <svg class="arrow-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-    <path d="M 100 35 L 40 35 L 40 5 L 0 50 L 40 95 L 40 65 L 100 65 Z" fill="#D75FA2" />
-   </svg>
-   <div class="name-text">PEACE UDUAK<br>GODWIN</div>
-  </div>
-  
- </div>
-</main>
-
-
-
-
- <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
-
 </html>

@@ -1,428 +1,351 @@
+/* =========================================
+   VARIABLES & RESET
+   ========================================= */
 :root {
- --color-bg-header: #B1DB0F;
- --color-bg-body: #5A0635;
- --color-text-main: #5A0635;
- --color-pill-bg: #D75FA2;
- --color-text-light: #ffffff;
- --font-heading: 'League Spartan', sans-serif;
- --font-body: 'Montserrat', sans-serif;
- --header-height: 80px;
- --transition-speed: 0.3s;
+  --color-bg-header: #B1DB0F;
+  --color-bg-body: #5A0635;
+  --color-text-main: #5A0635;
+  --color-pill-bg: #D75FA2;
+  --color-text-light: #ffffff;
+  
+  --font-heading: 'League Spartan', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+  
+  --header-height: 80px;
+  --transition-speed: 0.3s;
+  
+  --magenta: #D75FA2;
+  --lime: #B1DB0F;
+  --dark-magenta: #5A0635;
+  --black: #000000;
 }
 
-* {
- margin: 0;
- padding: 0;
- box-sizing: border-box;
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--black);
 }
 
 body {
- background-color: var(--color-bg-body);
- font-family: var(--font-body);
- color: var(--color-text-light);
- -webkit-font-smoothing: antialiased;
- -moz-osx-font-smoothing: grayscale;
- overflow-x: hidden;
-}
-
-header {
- background-color: var(--color-bg-header);
- width: 100%;
- position: fixed;
- top: 0;
- left: 0;
- z-index: 1000;
- box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
-}
-
-.header-inner {
- height: var(--header-height);
- display: flex;
- align-items: center;
- justify-content: space-between;
- padding: 0 1.5rem;
- max-width: 1400px;
- margin: 0 auto;
- position: relative;
-}
-
-.logo {
- text-decoration: none;
- z-index: 101;
- display: flex;
- align-items: center;
-}
-
-.logo img {
- height: 60px;
- width: auto;
- display: block;
- border-radius: 50%;
- aspect-ratio: 1 / 1;
- object-fit: cover;
- border: 0.2px solid #5A0635;
-}
-
-.hamburger {
- display: block;
- position: relative;
- width: 32px;
- height: 24px;
- background: transparent;
- border: none;
- cursor: pointer;
- z-index: 101;
- padding: 0;
-}
-
-.hamburger span {
- display: block;
- position: absolute;
- width: 100%;
- height: 4px;
- background-color: var(--color-text-main);
- border-radius: 4px;
- transition: all var(--transition-speed) ease-in-out;
-}
-
-.hamburger span:nth-child(1) {
- top: 0px;
-}
-
-.hamburger span:nth-child(2) {
- top: 10px;
-}
-
-.hamburger span:nth-child(3) {
- top: 20px;
-}
-
-.hamburger.is-active span:nth-child(1) {
- top: 10px;
- transform: rotate(45deg);
-}
-
-.hamburger.is-active span:nth-child(2) {
- opacity: 0;
-}
-
-.hamburger.is-active span:nth-child(3) {
- top: 10px;
- transform: rotate(-45deg);
-}
-
-nav {
- position: absolute;
- top: var(--header-height);
- left: 0;
- width: 100%;
- background-color: var(--color-bg-header);
- max-height: 0;
- overflow: hidden;
- transition: max-height var(--transition-speed) ease-out;
-}
-
-nav.is-open {
- max-height: 400px;
-}
-
-ul {
- list-style: none;
- display: flex;
- flex-direction: column;
- align-items: center;
- padding: 1rem 0 2rem 0;
- gap: 1.5rem;
-}
-
-li {
- position: relative;
- display: flex;
- align-items: center;
- justify-content: center;
-}
-
-a.nav-link {
- text-decoration: none;
- color: var(--color-text-main);
- font-family: var(--font-heading);
- font-size: 1.25rem;
- font-weight: 700;
- text-transform: uppercase;
- letter-spacing: 0.5px;
- transition: all var(--transition-speed) ease;
- padding: 0.5rem 1.2rem;
- border-radius: 8px;
- position: relative;
- z-index: 2;
-}
-
-li.active>a.nav-link {
- background-color: var(--color-pill-bg);
- box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-}
-
-.cursor-icon {
- position: absolute;
- bottom: -12px;
- right: -15px;
- width: 28px;
- height: 28px;
- z-index: 3;
- pointer-events: none;
- transform: rotate(-15deg);
- filter: drop-shadow(1px 1px 0px rgba(0, 0, 0, 0.2));
- opacity: 0;
- transition: opacity 0.2s ease;
-}
-
-li.active .cursor-icon {
- opacity: 1;
-}
-
-main {
- padding-top: var(--header-height);
-}
-
-section {
- min-height: 100vh;
- padding: 4rem 2rem;
- display: flex;
- flex-direction: column;
- justify-content: center;
- align-items: center;
- text-align: center;
-}
-
-.section-content {
- max-width: 800px;
-}
-
-#about,
-#projects {
- background-color: #5A0635;
-}
-
-section h2 {
- font-family: var(--font-heading);
- font-size: 2.5rem;
- color: var(--color-bg-header);
- margin-bottom: 1.5rem;
- text-transform: uppercase;
-}
-
-section p {
- font-size: 1.1rem;
- line-height: 1.6;
- color: #d0d0d0;
- margin-bottom: 1rem;
-}
-
-section:nth-child(even) {
- background-color: #0a0a0a;
-}
-
-@media (min-width: 768px) {
- :root {
-  --header-height: 100px;
- }
-
- .header-inner {
-  padding: 0 3rem;
- }
-
- .logo img {
-  height: 80px;
- }
-
- .hamburger {
-  display: none;
- }
-
- nav {
-  position: static;
-  max-height: none;
-  overflow: visible;
-  width: auto;
-  background-color: transparent;
- }
-
- ul {
-  flex-direction: row;
-  gap: 1rem;
-  padding: 0;
- }
-
- a.nav-link {
-  font-size: 1.1rem;
-  padding: 0.6rem 1rem;
- }
-
- .cursor-icon {
-  width: 32px;
-  height: 32px;
-  bottom: -18px;
-  right: -20px;
- }
-}
-
-@media (min-width: 1024px) {
- :root {
-  --header-height: 120px;
- }
-
- .logo img {
-  height: 95px;
- }
-
- ul {
-  gap: 2rem;
- }
-
- a.nav-link {
-  font-size: 1.4rem;
-  padding: 0.6rem 1.5rem;
- }
-
- .cursor-icon {
-  width: 36px;
-  height: 36px;
-  bottom: -22px;
-  right: -28px;
- }
+  background-color: var(--color-bg-body);
+  font-family: var(--font-body);
+  color: var(--color-text-light);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  min-height: 100vh;
 }
 
 /* =========================================
-   HOME PAGE HERO SECTION (Final Fix)
+   HEADER & NAVIGATION
    ========================================= */
-
-.home-main {
- /* Black to Magenta gradient */
- background: linear-gradient(180deg, #000000 0%, #1a0010 45%, #5A0635 100%);
- padding-top: var(--header-height);
- min-height: 100vh;
- display: flex;
- flex-direction: column;
- justify-content: flex-end;
- overflow: hidden;
- position: relative;
+header {
+  background-color: var(--color-bg-header);
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
-.hero-container {
- position: relative;
- width: 100%;
- height: 85vh; 
+.header-inner {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
 }
 
-/* 1. The PORTFOLIO Text */
+.logo {
+  text-decoration: none;
+  z-index: 101;
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  display: block;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 0.2px solid var(--color-text-main);
+}
+
+/* Hamburger Menu Icon */
+.hamburger {
+  display: block;
+  position: relative;
+  width: 32px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 101;
+  padding: 0;
+}
+
+.hamburger span {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background-color: var(--color-text-main);
+  border-radius: 4px;
+  transition: all var(--transition-speed) ease-in-out;
+}
+
+.hamburger span:nth-child(1) { top: 0px; }
+.hamburger span:nth-child(2) { top: 10px; }
+.hamburger span:nth-child(3) { top: 20px; }
+
+.hamburger.is-active span:nth-child(1) { top: 10px; transform: rotate(45deg); }
+.hamburger.is-active span:nth-child(2) { opacity: 0; }
+.hamburger.is-active span:nth-child(3) { top: 10px; transform: rotate(-45deg); }
+
+/* Mobile Navigation Menu */
+nav {
+  position: absolute;
+  top: var(--header-height);
+  left: 0;
+  width: 100%;
+  background-color: var(--color-bg-header);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height var(--transition-speed) ease-out;
+}
+
+nav.is-open { 
+  max-height: 400px; 
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 0 2rem 0;
+  gap: 1.5rem;
+}
+
+li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+a.nav-link {
+  text-decoration: none;
+  color: var(--color-text-main);
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all var(--transition-speed) ease;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+li.active > a.nav-link {
+  background-color: var(--color-pill-bg);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.cursor-icon {
+  position: absolute;
+  bottom: -12px;
+  right: -15px;
+  width: 28px;
+  height: 28px;
+  z-index: 3;
+  pointer-events: none;
+  transform: rotate(-15deg);
+  filter: drop-shadow(1px 1px 0px rgba(0, 0, 0, 0.2));
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+li.active .cursor-icon { 
+  opacity: 1; 
+}
+
+/* =========================================
+   HERO SECTION (Fixed Layout)
+   ========================================= */
+.portfolio-cover {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-top: var(--header-height);
+  overflow: hidden;
+  background: linear-gradient(180deg, #030003 0%, #10000a 27%, #260018 57%, #5A0635 100%);
+}
+
+/* 1. The Portrait Image */
+.portrait {
+  position: absolute;
+  z-index: 2; /* In front of the text */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: 0 auto; /* Perfectly centers the image */
+  width: 95vw; /* Scaled down so she doesn't swallow the screen */
+  max-width: 450px; 
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transform: translateX(-7%);
+}
+
+/* 2. The PORTFOLIO Text */
 .portfolio-title {
- position: absolute;
- top: 45%;
- left: 50%;
- transform: translate(-50%, -50%);
- font-family: 'Graduate', sans-serif;
- font-size: clamp(60px, 18vw, 136px); 
- color: #B1DB0F; 
- -webkit-text-stroke: 2px #000000;
- text-shadow: 6px 6px 0px #000000;
- line-height: 0.8;
- z-index: 1; /* Keeps it BEHIND the image */
- white-space: nowrap;
- letter-spacing: -2px;
- margin: 0;
+  position: absolute;
+  z-index: 3; /* Behind the image */
+  top: 61%; /* Positioned nicely on her chest */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--lime);
+  font-family: var(--font-heading);
+  /* 11.5vw ensures all 9 letters fit on any phone screen */
+  font-size: clamp(3rem, 11.5vw, 9rem); 
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+  text-align: center;
+  width: 100%;
+  margin: 0;
 }
 
-/* 2. The Image - SHIFTED LEFT */
-.hero-image {
- position: absolute;
- bottom: 0;
- left: 0; /* Shifts image to the left */
- width: 100%;
- max-width: 550px; 
- height: auto;
- z-index: 2; /* Puts her IN FRONT of the text */
- object-fit: contain;
- object-position: bottom left;
- 
- /* THE FIX: Drops the black background completely */
- mix-blend-mode: screen; 
+/* Outline effect for the middle letters (RTF) */
+.portfolio-title .outlined {
+  position: relative;
+  color: transparent;
+  -webkit-text-stroke: clamp(1px, 0.22vw, 3px) var(--lime);
 }
 
 /* 3. The Badge */
-.badge-graphic-design {
- position: absolute;
- top: 55%;
- left: 5%;
- background-color: #B1DB0F;
- color: #5A0635;
- font-family: 'League Spartan', sans-serif;
- font-weight: 700;
- font-size: 20px; 
- line-height: 1.1;
- padding: 6px 14px;
- border-radius: 12px 12px 12px 0px; 
- z-index: 3;
- transform: rotate(-3deg);
+.design-badge {
+  position: absolute;
+  z-index: 4;
+  top: 51%; /* Above the text */
+  left: 1%;
+  padding: 0.45em 0.62em 0.42em;
+  border-radius: 0.7rem 0.7rem 0.7rem 0;
+  background: var(--lime);
+  color: var(--dark-magenta);
+  font-family: var(--font-heading);
+  font-size: clamp(1rem, 3.5vw, 1.8rem);
+  font-weight: 800;
+  line-height: 0.96;
+  text-align: center;
+  transform: rotate(-2deg);
 }
 
 /* 4. The Name & Arrow */
-.name-container {
- position: absolute;
- top: 65%;
- right: 5%;
- display: flex;
- align-items: center;
- gap: 8px;
- z-index: 3;
+.designer-name {
+  position: absolute;
+  z-index: 4;
+  top: 68%; /* Moved down to her chest level */
+  right: 0.7%;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--lime);
+  font-family: var(--font-heading);
+  font-size: clamp(0.7rem, 2.5vw, 1.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: left;
 }
 
-/* Sleek Arrow Style */
-.arrow-icon {
- width: 40px;
- height: 20px;
+.name-arrow {
+  width: clamp(2rem, 5vw, 3.5rem);
+  height: auto;
+  flex: 0 0 auto;
 }
 
-.name-text {
- font-family: 'League Spartan', sans-serif;
- font-size: 14px;
- font-weight: 700;
- color: #B1DB0F;
- line-height: 1.2;
- text-align: left;
-}
-
-/* Desktop Adjustments */
+/* =========================================
+   DESKTOP MEDIA QUERIES (768px and up)
+   ========================================= */
 @media (min-width: 768px) {
- .hero-container {
-  height: 90vh;
- }
- 
- .hero-image {
-  max-width: 650px; 
-  left: 5%; /* Shifts it left on desktop */
- }
- 
- .portfolio-title {
-  top: 40%;
- }
- 
- .badge-graphic-design {
-  top: 45%;
-  left: 15%;
-  font-size: 24px;
- }
- 
- .name-container {
-  top: 60%;
-  right: 15%;
- }
- 
- .arrow-icon {
-  width: 60px;
-  height: 30px;
- }
- 
- .name-text {
-  font-size: 16px;
- }
+  :root { 
+    --header-height: 100px; 
+  }
+  
+  /* Desktop Header & Nav */
+  .header-inner { padding: 0 3rem; }
+  .logo img { height: 80px; }
+  .hamburger { display: none; }
+  
+  nav {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    width: auto;
+    background-color: transparent;
+  }
+  
+  ul {
+    flex-direction: row;
+    gap: 1rem;
+    padding: 0;
+  }
+  
+  a.nav-link {
+    font-size: 1.1rem;
+    padding: 0.6rem 1rem;
+  }
+  
+  .cursor-icon {
+    width: 32px;
+    height: 32px;
+    bottom: -18px;
+    right: -20px;
+  }
+  
+  /* Desktop Hero Adjustments */
+  .portrait { 
+    width: 85vw; 
+    max-width: 700px; 
+  }
+  
+  .portfolio-title { 
+    top: 55%; 
+    font-size: clamp(7rem, 12vw, 11rem); 
+  }
+  
+  .design-badge { 
+    top: 45%; 
+    left: 10%; 
+  }
+  
+  .designer-name { 
+    top: 65%; 
+    right: 10%; 
+  }
+}
+
+@media (min-width: 1024px) {
+  :root { --header-height: 120px; }
+  .logo img { height: 95px; }
+  ul { gap: 2rem; }
+  a.nav-link { font-size: 1.4rem; padding: 0.6rem 1.5rem; }
+  .cursor-icon { width: 36px; height: 36px; bottom: -22px; right: -28px; }
 }
