@@ -16,10 +16,6 @@
  box-sizing: border-box;
 }
 
-html {
- scroll-behavior: smooth;
-}
-
 body {
  background-color: var(--color-bg-body);
  font-family: var(--font-body);
@@ -196,7 +192,6 @@ section {
  justify-content: center;
  align-items: center;
  text-align: center;
- scroll-margin-top: var(--header-height);
 }
 
 .section-content {
